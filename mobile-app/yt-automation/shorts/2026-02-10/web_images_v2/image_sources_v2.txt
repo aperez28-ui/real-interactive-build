@@ -1,0 +1,29 @@
+01_cracked_concrete.png
+Source: https://commons.wikimedia.org/wiki/File:Cracked_concrete_disp_8k_(Dimitrios_Savva_via_Poly_Haven).png
+Author: Dimitrios Savva (Poly Haven)
+License: CC0 1.0
+
+02_roman_harbor.jpg
+Source: https://commons.wikimedia.org/wiki/File:Roman_Harbor_(3710411380).jpg
+Author: upyernoz
+License: CC BY 2.0
+
+03_volcanic_ash.jpg
+Source: https://commons.wikimedia.org/wiki/File:Volcanic_Ash_from_Mount_St_Helens_-_GeoDIL_460.jpg
+Author: USGS
+License: Public Domain (US Government)
+
+04_tobermorite.jpg
+Source: https://commons.wikimedia.org/wiki/File:Tobermorite-540539.jpg
+Author: John Sobolewski (JSS)
+License: CC BY 3.0
+
+05_aqueduct.jpg
+Source: https://commons.wikimedia.org/wiki/File:Roman_Aqueduct,_Tarragona_Spain.jpg
+Author: Douglas Smith
+License: CC BY-SA 2.0
+
+06_pantheon_oculus.jpg
+Source: https://commons.wikimedia.org/wiki/File:Interior_oculus_of_the_Rome_Pantheon.jpg
+Author: Jorge Láscar
+License: CC BY-SA 4.0

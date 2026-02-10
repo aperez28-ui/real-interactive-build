@@ -1,0 +1,29 @@
+01_cracked_concrete.jpg
+Source: https://commons.wikimedia.org/wiki/File:Free_Crumbling_Cracked_Cement_Texture_Creative_Commons.jpg
+Author: D. Sharon Pruitt
+License: CC BY 2.0
+
+02_roman_harbor.jpg
+Source: https://commons.wikimedia.org/wiki/File:Roman_Harbor_(3710411380).jpg
+Author: upyernoz
+License: CC BY 2.0
+
+03_volcanic_ash.jpg
+Source: https://commons.wikimedia.org/wiki/File:Volcanic_ash_30410914-076_large.jpg
+Author: David E. Wieprecht (USGS)
+License: Public Domain (US Gov)
+
+04_tobermorite.jpg
+Source: https://commons.wikimedia.org/wiki/File:Tobermorite-540539.jpg
+Author: John Sobolewski (JSS)
+License: CC BY 3.0
+
+05_aqueduct.jpg
+Source: https://commons.wikimedia.org/wiki/File:Caesarea_Maritima_aqueduct.jpg
+Author: Mark87
+License: Public Domain (author released)
+
+06_pantheon_oculus.jpg
+Source: https://commons.wikimedia.org/wiki/File:Interior_oculus_of_the_Rome_Pantheon.jpg
+Author: (per Commons page)
+License: CC BY-SA 4.0

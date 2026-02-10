@@ -1,0 +1,13 @@
+file '/Users/aperez28/Downloads/Interactive-system-build/real-interactive-build/mobile-app/yt-automation/shorts/2026-02-10/web_images_v2_jpg/01_cracked_concrete.jpg'
+duration 4
+file '/Users/aperez28/Downloads/Interactive-system-build/real-interactive-build/mobile-app/yt-automation/shorts/2026-02-10/web_images_v2_jpg/02_roman_harbor.jpg'
+duration 4
+file '/Users/aperez28/Downloads/Interactive-system-build/real-interactive-build/mobile-app/yt-automation/shorts/2026-02-10/web_images_v2_jpg/03_volcanic_ash.jpg'
+duration 7
+file '/Users/aperez28/Downloads/Interactive-system-build/real-interactive-build/mobile-app/yt-automation/shorts/2026-02-10/web_images_v2_jpg/04_tobermorite.jpg'
+duration 8
+file '/Users/aperez28/Downloads/Interactive-system-build/real-interactive-build/mobile-app/yt-automation/shorts/2026-02-10/web_images_v2_jpg/05_aqueduct.jpg'
+duration 8
+file '/Users/aperez28/Downloads/Interactive-system-build/real-interactive-build/mobile-app/yt-automation/shorts/2026-02-10/web_images_v2_jpg/06_pantheon_oculus.jpg'
+duration 29
+file '/Users/aperez28/Downloads/Interactive-system-build/real-interactive-build/mobile-app/yt-automation/shorts/2026-02-10/web_images_v2_jpg/06_pantheon_oculus.jpg'

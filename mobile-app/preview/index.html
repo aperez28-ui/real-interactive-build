@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StudyFlow AI Preview</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="bg-canvas" aria-hidden="true"></canvas>
+    <main class="page">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">StudyFlow AI</p>
+          <h1>Interactive preview, now with real flows.</h1>
+          <p class="subhead">
+            Experience onboarding, task planning, AI study tools, and a built-in tutor — all in a
+            click-through prototype.
+          </p>
+          <div class="cta-row">
+            <button class="btn primary" onclick="showScreen('login')">Launch Preview</button>
+            <button class="btn ghost" onclick="showScreen('onboarding')">View Onboarding</button>
+            <button class="btn ghost" onclick="toggleScreenshotMode()">Screenshot Mode</button>
+          </div>
+        </div>
+        <div class="device">
+          <div class="device-screen">
+            <section class="screen auth" data-screen="login">
+              <div class="brand">
+                <span>StudyFlow AI</span>
+                <p>Plan smarter. Study better.</p>
+              </div>
+              <div class="overlay">
+                <h3>Plan smarter study weeks</h3>
+                <p>AI scheduling + study tools</p>
+              </div>
+              <div class="field">
+                <label>Email</label>
+                <input class="input" placeholder="you@school.edu" />
+              </div>
+              <div class="field">
+                <label>Password</label>
+                <input class="input" type="password" placeholder="••••••••" />
+              </div>
+              <button id="loginBtn" class="btn primary">Log In</button>
+              <button id="createAccountBtn" class="btn ghost">Create an account</button>
+              <button class="btn ghost" onclick="window.open('privacy.html','_blank')">Legal & Privacy</button>
+            </section>
+
+            <section class="screen auth hidden" data-screen="signup">
+              <div class="brand">
+                <span>Create Account</span>
+                <p>Start planning smarter.</p>
+              </div>
+              <div class="overlay">
+                <h3>Create your study profile</h3>
+                <p>One minute to get started</p>
+              </div>
+              <div class="field">
+                <label>Full name</label>
+                <input class="input" placeholder="Ava Khan" />
+              </div>
+              <div class="field">
+                <label>Email</label>
+                <input class="input" placeholder="you@school.edu" />
+              </div>
+              <div class="field">
+                <label>Password</label>
+                <input class="input" type="password" placeholder="••••••••" />
+              </div>
+              <button id="signupBtn" class="btn primary">Sign Up</button>
+              <button id="backToLogin" class="btn ghost">Back to login</button>
+            </section>
+
+            <section class="screen onboarding hidden" data-screen="onboarding">
+              <div class="onboarding-header">
+                <h2>Welcome to StudyFlow</h2>
+                <p>Tell us your week and we’ll build it.</p>
+              </div>
+              <div class="overlay">
+                <h3>Personalized onboarding</h3>
+                <p>Goals, availability, and preferences</p>
+              </div>
+              <div class="card highlight">
+                <h3>1. Import your deadlines</h3>
+                <p>Connect a calendar or add tasks manually.</p>
+              </div>
+              <div class="card">
+                <h3>2. Set study hours</h3>
+                <p>Pick days you want to focus.</p>
+                <div class="pill-grid">
+                  <button class="pill">Mon</button>
+                  <button class="pill active">Tue</button>
+                  <button class="pill active">Wed</button>
+                  <button class="pill">Thu</button>
+                  <button class="pill active">Fri</button>
+                </div>
+              </div>
+              <div class="card">
+                <h3>3. Choose your goal</h3>
+                <div class="segmented">
+                  <button class="seg active">Grades</button>
+                  <button class="seg">Time</button>
+                  <button class="seg">Balance</button>
+                </div>
+              </div>
+              <button class="btn primary" onclick="showScreen('tasks')">Start planning</button>
+              <button class="btn ghost" onclick="showScreen('login')">Back to login</button>
+            </section>
+
+            <section class="screen tasks hidden" data-screen="tasks">
+              <div class="screen-header">
+                <div>
+                  <h2>Your Tasks</h2>
+                  <p>Stay ahead with AI scheduling.</p>
+                </div>
+                <button id="addTaskBtn" class="pill">+ Add</button>
+              </div>
+              <div class="overlay">
+                <h3>All deadlines in one place</h3>
+                <p>Track effort, urgency, and risk</p>
+              </div>
+              <div class="insight-row">
+                <div class="chip">2 deadlines this week</div>
+                <div class="chip warn">1 high-risk task</div>
+                <button class="chip action" onclick="showScreen('pricing')">Upgrade</button>
+              </div>
+              <div id="taskList" class="stack"></div>
+              <button class="btn ghost full" onclick="alert('Reminders scheduled')">Schedule reminders</button>
+            </section>
+
+            <section class="screen tasks hidden" data-screen="add">
+              <div class="screen-header">
+                <div>
+                  <h2>Add Task</h2>
+                  <p>Capture a new deadline fast.</p>
+                </div>
+              </div>
+              <div class="overlay">
+                <h3>Capture tasks fast</h3>
+                <p>Estimate time in seconds</p>
+              </div>
+              <div class="field">
+                <label>Task name</label>
+                <input id="taskTitle" class="input" placeholder="Chemistry lab report" />
+              </div>
+              <div class="field">
+                <label>Deadline</label>
+                <input id="taskDeadline" class="input" placeholder="Feb 20" />
+              </div>
+              <div class="field">
+                <label>Estimated study time (hrs)</label>
+                <input id="taskHours" class="input" placeholder="4" />
+              </div>
+              <div class="field">
+                <label>Difficulty</label>
+                <input id="taskDifficulty" class="input" placeholder="Easy / Medium / Hard" />
+              </div>
+              <button id="saveTaskBtn" class="btn primary">Save task</button>
+              <button id="cancelTaskBtn" class="btn ghost">Cancel</button>
+            </section>
+
+            <section class="screen scheduler hidden" data-screen="scheduler">
+              <div class="screen-header">
+                <div>
+                  <h2>AI Schedule</h2>
+                  <p>Balanced around your deadlines.</p>
+                </div>
+                <button id="resyncBtn" class="pill">Resync</button>
+              </div>
+              <div class="overlay">
+                <h3>AI suggests study blocks</h3>
+                <p>Balanced around exams</p>
+              </div>
+              <div class="card analytics">
+                <div>
+                  <p class="label">Weekly focus</p>
+                  <h3>7.5 hrs</h3>
+                </div>
+                <div class="sparkline"></div>
+              </div>
+              <div id="scheduleList" class="stack"></div>
+            </section>
+
+            <section class="screen tools hidden" data-screen="tools">
+              <div class="screen-header">
+                <div>
+                  <h2>AI Study Tools</h2>
+                  <p id="premiumBadge" class="badge">Premium locked</p>
+                </div>
+                <button class="pill" onclick="showScreen('pricing')">Upgrade</button>
+              </div>
+              <div class="overlay">
+                <h3>Turn notes into insights</h3>
+                <p>Summaries, flashcards, questions</p>
+              </div>
+              <div class="field">
+                <label>Paste study text</label>
+                <textarea class="input multiline" placeholder="Paste lecture notes or textbook paragraphs..."></textarea>
+              </div>
+              <button id="upgradeBtn" class="btn primary">Upgrade to Premium</button>
+              <button id="summarizeBtn" class="btn ghost">Summarize into bullets</button>
+              <button id="flashcardsBtn" class="btn ghost">Generate flashcards</button>
+              <button id="questionsBtn" class="btn ghost">Create practice questions</button>
+              <div class="card">
+                <h3>Output</h3>
+                <pre id="aiOutput" class="output"></pre>
+              </div>
+            </section>
+
+            <section class="screen tutor hidden" data-screen="tutor">
+              <div class="screen-header">
+                <div>
+                  <h2>StudyFlow Tutor</h2>
+                  <p>Ask for explanations or study plans.</p>
+                </div>
+                <button class="pill" onclick="showScreen('pricing')">Upgrade</button>
+              </div>
+              <div class="overlay">
+                <h3>Chat with your AI tutor</h3>
+                <p>Guidance tailored to deadlines</p>
+              </div>
+              <div id="chatThread" class="chat"></div>
+              <div class="chat-input">
+                <input id="chatInput" class="input" placeholder="Ask me anything..." />
+                <button id="chatSend" class="btn primary">Send</button>
+              </div>
+            </section>
+
+            <section class="screen progress hidden" data-screen="progress">
+              <div class="screen-header">
+                <div>
+                  <h2>Progress Dashboard</h2>
+                  <p>Predictive focus insights.</p>
+                </div>
+              </div>
+              <div class="overlay">
+                <h3>Predictive progress</h3>
+                <p>Know what needs attention</p>
+              </div>
+              <div class="card">
+                <p class="label">On-time completion rate</p>
+                <h3 id="progressRate">82%</h3>
+                <p id="progressMeta">Upcoming tasks: 2 • Overdue: 0</p>
+              </div>
+              <div class="card">
+                <p class="label">Workload pressure</p>
+                <h3 id="progressRisk">Medium</h3>
+                <div class="bar"><span id="progressBar" style="width: 35%"></span></div>
+                <p>Plan 1 extra study block to reduce risk.</p>
+              </div>
+              <div class="card">
+                <p class="label">Focus streak</p>
+                <h3>5 days</h3>
+                <p>Keep it up to unlock premium insights.</p>
+              </div>
+              <button class="btn ghost full" onclick="window.open('privacy.html','_blank')">Legal & Privacy</button>
+            </section>
+
+            <section class="screen pricing hidden" data-screen="pricing">
+              <div class="screen-header">
+                <div>
+                  <h2>Go Premium</h2>
+                  <p>Unlock AI tutor + tools.</p>
+                </div>
+              </div>
+              <div class="overlay">
+                <h3>Upgrade to Premium</h3>
+                <p>Unlock AI tutor + tools</p>
+              </div>
+              <div class="card pricing-card">
+                <div>
+                  <h3>Premium Monthly</h3>
+                  <p class="price">$6.99/mo</p>
+                </div>
+                <ul>
+                  <li>AI tutor + summaries</li>
+                  <li>Flashcards + questions</li>
+                  <li>Advanced analytics</li>
+                </ul>
+                <button class="btn primary" onclick="upgradePremium()">Start free trial</button>
+              </div>
+              <button class="btn ghost" onclick="showScreen('tools')">Back to tools</button>
+            </section>
+
+            <nav class="tabs" aria-label="Primary">
+              <button class="tab" data-tab="tasks">Tasks</button>
+              <button class="tab" data-tab="scheduler">Schedule</button>
+              <button class="tab" data-tab="tools">AI Tools</button>
+              <button class="tab" data-tab="tutor">Tutor</button>
+              <button class="tab" data-tab="progress">Progress</button>
+            </nav>
+          </div>
+        </div>
+      </header>
+    </main>
+    <script src="https://unpkg.com/three@0.159.0/build/three.min.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

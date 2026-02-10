@@ -1,0 +1,48 @@
+Package: Apollo 11 “1201/1202” Computer Alarms (1969)
+Date: 2026-02-10
+
+Fresh ideas (2):
+1) Apollo 11’s 1201/1202 alarms: the split‑second call that saved the moon landing.
+2) The 1904 Olympic marathon: chaotic rules, cheating, and a near‑fatal race.
+
+Best pick: Apollo 11’s 1201/1202 alarms
+
+Hook:
+Minutes from the Moon, the Apollo 11 computer started flashing alarms—and one person decided to keep going.
+
+60s narration script (~150 words):
+July 20, 1969. Apollo 11 is descending to the Moon when the guidance computer starts throwing alarms: 1201 and 1202. Buzz Aldrin calls them out. In Mission Control, guidance officer Steve Bales and his team have seconds to decide: abort or continue. The alarms mean the computer is overloaded but still running the most important tasks. Thanks to earlier simulations, they recognize the code and advise: “Go.” The landing continues with a near‑empty fuel tank and Neil Armstrong steering away from a boulder field. Then: “Houston, Tranquility Base here. The Eagle has landed.” That quick call—made with almost no time—kept the mission alive. It’s one of the clearest moments where preparation and calm judgment changed history.
+
+On-screen caption script (short lines):
+Apollo 11
+Landing in 1969
+Alarms: 1201 / 1202
+Computer overloaded
+Seconds to decide
+Mission Control: GO
+Fuel running low
+Armstrong takes over
+Boulder field avoided
+“Eagle has landed”
+Preparation mattered
+History saved
+
+Title:
+The 5-Second Call That Saved Apollo 11
+
+Description:
+During the Apollo 11 moon landing, the guidance computer flashed 1201/1202 alarms. Mission Control had seconds to decide. They chose “GO,” and history followed.
+
+Hashtags (8-12):
+#history #shorts #apollo11 #space #nasa #moonlanding #1969 #science #engineering #fastfacts
+
+Thumbnail concept:
+Apollo lander + flashing red “1202” warning; bold text: “ABORT?”
+
+B-roll / visuals list:
+- Apollo 11 launch and descent footage
+- Mission Control room shots
+- Close-up of guidance computer readouts
+- Lunar surface approaching, boulder field
+- Neil Armstrong and Buzz Aldrin photos
+- “Eagle has landed” quote on screen

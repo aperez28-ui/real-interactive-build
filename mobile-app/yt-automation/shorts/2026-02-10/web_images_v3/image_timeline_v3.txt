@@ -1,0 +1,8 @@
+short_01 image timing (aligned to captions intent)
+
+00:00-00:04 01_rebar_concrete.jpg
+00:04-00:08 02_roman_harbor.jpg
+00:08-00:15 03_volcanic_ash.jpg
+00:15-00:23 04_tobermorite.jpg
+00:23-00:31 05_aqueduct.jpg
+00:31-00:60 06_pantheon_oculus.jpg

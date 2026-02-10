@@ -1,0 +1,19 @@
+Style: Illustration, clean lines, slight texture, high contrast, history education vibe, 9:16 vertical, minimal modern elements, readable at small size.
+
+Image 1 (0–4s):
+Prompt: Split-scene illustration. Left: cracked modern concrete surface with rebar exposed. Right: intact ancient Roman harbor block, sea waves lapping. Subtle label vibe, no actual text. Vertical 9:16.
+
+Image 2 (4–8s):
+Prompt: Ancient Roman pier/harbor at dusk, massive stone blocks, small figures for scale. Calm sea. Emphasize age and durability. Vertical 9:16.
+
+Image 3 (8–15s):
+Prompt: Stylized ingredient diagram: volcanic ash (dark powder), lime (white powder), seawater (blue wave) swirling into a stone mold. Educational illustration style. Vertical 9:16.
+
+Image 4 (15–23s):
+Prompt: Cross-section of concrete with glowing crystal growth inside. Labeled in visual sense only (no text). Blue-green crystals forming within stone. Vertical 9:16.
+
+Image 5 (23–31s):
+Prompt: Wide illustration of Roman engineering—aqueduct arches leading to a harbor, strong lines, warm earth tones. Vertical 9:16.
+
+Image 6 (31–60s):
+Prompt: Interior view of the Pantheon dome with oculus light beam, subtle crystal texture overlay on the stone to imply strengthening. Vertical 9:16.

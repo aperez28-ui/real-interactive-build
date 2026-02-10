@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Self as System v1 — Lure/Chase</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="page">
+      <section id="rule-inventory" class="panel">
+        <div class="panel-title">Visual Rule Tests — Inventory</div>
+        <div class="panel-grid">
+          <div>
+            <div class="panel-label">Keep (2)</div>
+            <div class="panel-text">1) Motion as tension: speed tells a story of risk. 2) Elastic drift on the protagonist for readability.</div>
+          </div>
+          <div>
+            <div class="panel-label">Cut (1)</div>
+            <div class="panel-text">Noise-driven spin. It looked alive on paper but ruined intent in motion.</div>
+          </div>
+          <div>
+            <div class="panel-label">Tighten (1)</div>
+            <div class="panel-text">Pursuit acceleration. It needs caps and a visible ramp instead of a sudden lunge.</div>
+          </div>
+          <div>
+            <div class="panel-label">New question (1)</div>
+            <div class="panel-text">Can a single feint gesture feel like language, not a trick?</div>
+          </div>
+        </div>
+      </section>
+
+      <div id="canvas-wrap">
+        <canvas id="c"></canvas>
+        <div id="fail">
+          <div class="fail-card">
+            <div class="fail-title">Captured</div>
+            <div class="fail-text">Your lure moved too predictably. Click to reset.</div>
+          </div>
+        </div>
+      </div>
+
+      <section id="system-panel" class="panel">
+        <div class="panel-title">Lure/Chase — v1</div>
+        <div class="panel-grid">
+          <div>
+            <div class="panel-label">Rules</div>
+            <div class="panel-text">1) The sigil follows the cursor with elastic delay. 2) The hunter accelerates as it closes. 3) A feint pulse briefly redirects the hunter.</div>
+          </div>
+          <div>
+            <div class="panel-label">Controls</div>
+            <div class="panel-text">Move: guide the sigil. Click: place a feint point that the hunter tracks for a moment.</div>
+          </div>
+          <div>
+            <div class="panel-label">Atmosphere</div>
+            <div class="panel-text">Submerged haze, ink trails, and a quiet vignette to keep focus.</div>
+          </div>
+        </div>
+        <div class="panel-reflection">
+          <div class="panel-label">v1 Reflection</div>
+          <div class="panel-text">
+            The system now has a readable stakes loop: tension rises as the hunter’s speed ramps and drops after a feint. The elastic delay keeps the sigil legible even when the cursor moves fast. The chase feels most like me when the shark orbits and fails to commit, which creates a breath between threats. It still drifts toward generic because the camera can feel too safe and centered. The capture moment is clear but could be more ritualized. I want v2 to add a short “stunned” state after a feint to make the language feel learned instead of reactive.
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
